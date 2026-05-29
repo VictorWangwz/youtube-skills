@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "youtube": {
+      "command": "uv",
+      "args": ["run", "--directory", "C:/Users/wangz/project/youtube-skills", "mcp/server.py"]
+    }
+  }
+}

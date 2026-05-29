@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Credentials — never commit these
+client_secret.json
+credentials.json
+
+# Downloads
+downloads/
+
+# Environment
+.env
+.env.*
+
+# uv
+.python-version

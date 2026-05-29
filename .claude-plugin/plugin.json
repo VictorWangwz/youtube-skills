@@ -1,0 +1,20 @@
+{
+  "name": "youtube-skills",
+  "description": "Modular YouTube toolkit for Claude Code: search videos, get transcripts, captions, subtitles, channel info, download media, subscribe, and post comments — backed by an MCP server.",
+  "version": "1.0.0",
+  "author": {
+    "name": "wangzhen5161@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "yt-dlp",
+    "transcript",
+    "captions",
+    "subtitles",
+    "download",
+    "mcp",
+    "search",
+    "channel"
+  ]
+}
